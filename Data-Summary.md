@@ -25,5 +25,5 @@ Data from different types of tissues are available for breast cancer patients (c
 
 ## Age and BMI distributions
 
-![Link to plot](./img/your_image.png)
+![Alt text](./img/histograms_age_bmi.png)
 
