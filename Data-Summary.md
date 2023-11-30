@@ -1,6 +1,8 @@
 # Data Summary
 
-Here, I describe our data.
+## Patients
+
+We have data from 72 breast cancer patients (cases) and 192 patients without breast cancer (normals).
 
 ## Type of tissues
 
@@ -10,14 +12,18 @@ Data from different types of tissues are available for breast cancer patients (c
 
 | Tissue type | Often labeled as: | Description | Availability |
 | ----------- | ----------------- | ----------- | ------------ |
-| Tumor | `TU` | Breast cancer tumor tissue. | Available for 72/72 (100%) of our cases. |
-| Adjacent normal | `AN` | Normal tissue adjacent to the tumor. | Available for 63/72 (87.5%) of our cases. |
-| Opposite quadrant | `OQ` | Tissue from the opposite quadrant of the breast in relation to tumor. | Available for 72/72 (100%) of our cases. |
-| Contralateral breast | `CUB` | Tissue from contralateral breast in relation to tumor. | Available for 72/72 (100%) of our cases. |
+| Tumor | `TU` | Breast cancer tumor tissue. | 72/72 (100%) |
+| Adjacent normal | `AN` | Normal tissue adjacent to the tumor. | 63/72 (87.5%) |
+| Opposite quadrant | `OQ` | Tissue from the opposite quadrant of the breast in relation to tumor. | 72/72 (100%) |
+| Contralateral breast | `CUB` | Tissue from contralateral breast in relation to tumor. | 72/72 (100%) |
 
 ### Controls 
 
 | Tissue type | Often labeled as: | Description | Availability |
 | ----------- | ----------------- | ----------- | ------------ |
-| Normal | `Normal` | Normal breast tissue. | Available for 192/192 (100%) of our controls. |
+| Normal | `Normal` | Normal breast tissue. | 192/192 (100%) |
+
+## Age and BMI distributions
+
+![Link to plot](./img/your_image.png)
 
