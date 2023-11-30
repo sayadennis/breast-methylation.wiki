@@ -10,5 +10,5 @@ Welcome to the breast-methylation wiki!
 
 # Data description
 
-Please see the separate data description page for details.
+Please see the separate [data description page](https://github.com/sayadennis/breast-methylation/wiki) for details.
 
