@@ -25,10 +25,10 @@ Data from different types of tissues are available for breast cancer patients (c
 
 ## Racial distribution
 
-|        | Asian     | Black or African American   | White        | Other     |   Total |
-|:-------|-----------|-----------------------------|--------------|-----------|--------:|
-| case   | 12 (4.3%) | 23 (8.2%)                   | 232 (83.2%)  | 12 (4.3%) |     279 |
-| normal | 0 (0.0%)  | 0 (0.0%)                    | 192 (100.0%) | 0 (0.0%)  |     192 |
+|        | Asian    | Black or African American   | White        | Other    |   Total |
+|:-------|:---------|:----------------------------|:-------------|:---------|--------:|
+| case   | 3 (4.2%) | 6 (8.3%)                    | 60 (83.3%)   | 3 (4.2%) |      72 |
+| normal | 0 (0.0%) | 0 (0.0%)                    | 192 (100.0%) | 0 (0.0%) |     192 |
 
 ## Age and BMI distributions
 
