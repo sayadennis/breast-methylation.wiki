@@ -65,5 +65,5 @@ Same two samples have ratio > 1.5. (205103220066_R08C01, 205134960188_R08C01)
 
 ## SNP probes heat map
 
-![Alt text](.img/snp-heatmap.jpeg)
+![Alt text](./img/snp-heatmap.jpeg)
 
