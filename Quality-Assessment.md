@@ -1,54 +1,22 @@
-# Quality assessment scores
+# Pre- and post-processing QA metrics
 
-## Proportion of probes with successful signal detection
+The following processing functions from the package SeSAMe were applied to the remaining data:
 
-If a high proportion of probes is missing raw intensity, might call for investigation.
+- Mask probes of poor design
+- Infer channel for Infinium-I probes
+- Dye bias correction (non-linear)
+- Detection p-value masking using oob
+- Background subtraction using oob
 
-Two samples from opposite quadrant tissue appear to have abnormally low detection success rate. (205103220066_R08C01, 205134960188_R08C01)
+Together, the preprocessing function call for the software package sesame is `openSesame(prep="QCDPB", ...)`. (More information about these functions can be found on the [Supplementary Vignette of SeSAMe](https://zhou-lab.github.io/sesame/dev/supplemental.html#Preprocessing_Functions).)
 
-![Alt text](./img/qa1.jpeg)
+The distributions of QA metrics prior to and following these processing functions are shown below.
 
-## Mean signal intensity
+![Alt text](./img/qc_violin.png)
 
-If there are any large discrepancies in mean signal intensity, it might call for further investigation.  
+# Removal of problematic samples
 
-Two samples from opposite quadrant tissue appear to have abnormally low mean signal intensity. (205103220066_R08C01, 205134960188_R08C01)
-
-![Alt text](./img/qa2.jpeg)
-
-## Median Beta values for CG probes
-
-Beta values are a metric of methylation levels. CG probes target CpG sites, where methylation can regulate expression. 
-
-Same two samples from opposite quadrant tissue appear to have low median beta values. (205103220066_R08C01, 205134960188_R08C01)
-
-![Alt text](./img/qa3.jpeg)
-
-## Median Beta values for CH probes
-
-CH probes target non-CpG sites, which are less common than CpG methylation but can still play an important role in regulation. 
-
-Same two samples from opposite quadrant tissue appear to have high median beta values. (205103220066_R08C01, 205134960188_R08C01)
-
-![Alt text](./img/qa4.jpeg)
-
-## Ratio of Red-to-Green median signal intensity
-
-The chip has red (methylated?) and green (unmethylated?) channels. The ratio indicates degree of methylation. 
-
-Some lower ratios are observed in adjacent normal samples. (Is this within expected range?) Normal samples have higher ratio overall (Is this within expected range?) 
-
-![Alt text](./img/qa5.jpeg)
-
-## Ratio of Top vs. Global Red/Green Ratios
-
-A high ratio indicates potential dye bias or RG distortion in the measurements. This can be caused by technical factors such as uneven labeling efficiency or scanner sensitivity. Dye bias can result in inaccurate methylation measurements. 
-
-Same two samples have ratio > 1.5. (205103220066_R08C01, 205134960188_R08C01)
-
-![Alt text](./img/qa6.jpeg)
-
-# Further visualizations for problematic samples
+Two opposite quadrant (`OQ`) samples have been removed due to problematic raw signals, namely <25% probes with successful signal detection, and >1.5 Dye bias. These samples are excluded from the violin plots above. Further visualizations of these samples were generated alongside the raw signal of another normal sample.
 
 - Problematic samples: 205103220066_R08C01, 205134960188_R08C01
 - Normal sample for comparison: 202234810048_R01C01
