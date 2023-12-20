@@ -1,4 +1,4 @@
-# Pre- and post-processing QA metrics
+# Quality assessment (QA) metrics pre- and post-processing 
 
 The following processing functions from the package SeSAMe were applied to the remaining data:
 
@@ -8,7 +8,7 @@ The following processing functions from the package SeSAMe were applied to the r
 - Detection p-value masking using oob
 - Background subtraction using oob
 
-Together, the preprocessing function call for the software package sesame is `openSesame(prep="QCDPB", ...)`. (More information about these functions can be found on the [Supplementary Vignette of SeSAMe](https://zhou-lab.github.io/sesame/dev/supplemental.html#Preprocessing_Functions).)
+Together, the preprocessing function call for the software package sesame is `openSesame(prep="QCDPB", ...)`. (More information about these functions can be found on the [Supplementary Vignette of SeSAMe](https://zhou-lab.github.io/sesame/dev/supplemental.html#Quality_Mask).)
 
 The distributions of QA metrics prior to and following these processing functions are shown below.
 
