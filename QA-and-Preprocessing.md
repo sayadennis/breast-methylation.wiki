@@ -1,4 +1,4 @@
-# Quality assessment (QA) metrics pre- and post-processing 
+# Quality metrics pre- and post-processing 
 
 The following processing functions from the package SeSAMe were applied to the remaining data:
 
