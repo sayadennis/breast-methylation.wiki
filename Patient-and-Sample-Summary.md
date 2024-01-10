@@ -1,14 +1,12 @@
-# Data Summary
-
-## Patients
+# Patients
 
 We have data from 72 breast cancer patients (cases) and 192 patients without breast cancer (normals).
 
-## Type of tissues
+# Type of tissue samples
 
 Data from different types of tissues are available for breast cancer patients (cases) and those who did not have breast cancer (normals).
 
-### Cases
+## Cases
 
 | Tissue type | Often labeled as: | Description | Availability |
 | ----------- | ----------------- | ----------- | ------------ |
@@ -17,20 +15,20 @@ Data from different types of tissues are available for breast cancer patients (c
 | Opposite quadrant | `OQ` | Tissue from the opposite quadrant of the breast in relation to tumor. | 72/72 (100%) |
 | Contralateral breast | `CUB` | Tissue from contralateral breast in relation to tumor. | 72/72 (100%) |
 
-### Controls 
+## Controls 
 
 | Tissue type | Often labeled as: | Description | Availability |
 | ----------- | ----------------- | ----------- | ------------ |
 | Normal | `Normal` | Normal breast tissue. | 192/192 (100%) |
 
-## Racial distribution
+# Racial distribution
 
 |        | Asian    | Black or African American   | White        | Other    |   Total |
 |:-------|:---------|:----------------------------|:-------------|:---------|--------:|
 | case   | 3 (4.2%) | 6 (8.3%)                    | 60 (83.3%)   | 3 (4.2%) |      72 |
 | normal | 0 (0.0%) | 0 (0.0%)                    | 192 (100.0%) | 0 (0.0%) |     192 |
 
-## Age and BMI distributions
+# Age and BMI distributions
 
 ![Alt text](./img/histograms_age_bmi.png)
 
