@@ -33,10 +33,8 @@ Leukocyte fractions were inferred using the `estimateLeukocyte()` function of `S
 
 100% of the samples were predicted correctly as female.
 
-Most non-white races were predicted to be white.
+In the table below, the rows show the true labels and the columns are the race predicted by `SeSAMe`. Most non-white races were predicted to be white.
 
-|                             | Predicted Race                    |
-|-----------------------------|-----------------------------------|
 |                             | BLACK OR AFRICAN AMERICAN | WHITE |
 |-----------------------------|---------------------------|-------|
 | Asian                       | 0                         | 12    |
