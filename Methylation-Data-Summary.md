@@ -15,15 +15,15 @@ Some papers have found that, based on a small subset of CpGs, ANs were distingui
 
 # Inferred vs. True age
 
-Age was inferred using the `predictAge()` function of `SeSAMe`. True age at the time of sample collection is known for all of our samples. 
+Age was inferred using the `predictAge()` function of `SeSAMe`, using the Horvath Clock model (downloaded from [here](https://github.com/zhou-lab/InfiniumAnnotationV1/blob/main/Anno/EPIC/Clock_PhenoAge.rds)). True age at the time of sample collection is known for all of our samples. 
 
-For most samples, the true age is much higher than the predicted age (points lie to the bottom right of the dashed x=y line). This is likely due to the accelerated agin of breast, which has been documented in many publications. (Hofstatter _et al._ 2018, Sehl _et al._ 2017)
+For most samples, the true age is much higher than the predicted age (points lie to the bottom right of the dashed x=y line). This is likely due to the accelerated agin of breast, which has been documented in many publications. ([Hofstatter et al. 2018](https://clinicalepigeneticsjournal.biomedcentral.com/articles/10.1186/s13148-018-0534-8), [Sehl et al. 2017](https://link.springer.com/article/10.1007/s10549-017-4218-4))
 
 The `R` value is the Pearson correlation coefficient. The slope of the regression line (red) is steeper in tumor (`TU`) compared to other tissue types. This potentially indicates accelerated epigenetic aging in tumor tissues.
 
 ![Alt text](./img/pred_age_scatter.png)
 
-# Estimated fradctions of leukocytes
+# Estimated fractions of leukocytes
 
 Leukocyte fractions were inferred using the `estimateLeukocyte()` function of `SeSAMe`. Normals appear to have generally lower levels of leukocytes. Distributions appear comparable between CUB/OQ/AN, but the spread is slightly wider in ANs. Tumor samples have a much wider spread, as well as a noticeably higher median.
 
