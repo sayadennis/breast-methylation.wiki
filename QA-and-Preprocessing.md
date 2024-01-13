@@ -8,26 +8,26 @@ The following processing functions from the package SeSAMe were applied to the r
 - Detection p-value masking using oob
 - Background subtraction using oob
 
-Together, the preprocessing function call for the software package sesame is `openSesame(prep="QCDPB", ...)`. (More information about these functions can be found on the [Supplementary Vignette of SeSAMe](https://zhou-lab.github.io/sesame/dev/supplemental.html#Quality_Mask).)
+Together, the preprocessing function call for the software package sesame is `openSesame(prep="QCDPB", ...)`. (More information about these functions can be found on the [Supplementary Vignette of SeSAMe](https://zhou-lab.github.io/sesame/dev/supplemental.html#Quality_Mask).) The distributions of QA metrics prior to and following these processing functions are shown below.
 
-The distributions of QA metrics prior to and following these processing functions are shown below.
+Samples with `frac_dt` (proportion of probes with successful signal detection) lower than 90% were removed from downstream analysis. There were three samples removed via this criteria: `205103220066_R08C01` (`OQ`), `205134960024_R03C01` (`CUB`), and `205134960188_R08C01` (`OQ`). 
 
 ![Alt text](./img/qc_violin.png)
 
-# Removal of problematic samples
+# Visualization on problematic signals
 
-Two opposite quadrant (`OQ`) samples have been removed due to problematic raw signals, namely <25% probes with successful signal detection, and >1.5 Dye bias. These samples are excluded from the violin plots above. Further visualizations of these samples were generated alongside the raw signal of another normal sample.
+Visualizations of the signals from these samples were generated for further investigation.
 
-- Problematic samples: 205103220066_R08C01, 205134960188_R08C01
-- Normal sample for comparison: 202234810048_R01C01
+- Problematic samples: `205103220066_R08C01` (`OQ`), `205134960024_R03C01` (`CUB`), `205134960188_R08C01` (`OQ`)
+- Normal sample for comparison: `202234810048_R01C01`
 
 ## QQ plots for dye bias
 
-![Alt text](./img/qq-plots.jpeg)
+![Alt text](./img/qq-plots.png)
 
 ## Heatmap of Intensity vs. Betas 
 
-![Alt text](./img/qa-heatmaps.jpeg)
+![Alt text](./img/qa-heatmaps.png)
 
 # Other
 
