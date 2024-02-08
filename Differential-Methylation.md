@@ -8,5 +8,5 @@ Method from (Ding et a. 2023 from Briefings in Bioinformatics)[https://academic.
 
 Equation for this multiple regression model:
 
-$$ \Beta = c_{Normal} \times \mathbb{1}_{Normal} + c_{CUB} \ times \mathbb{1}_{CUB} $$
+$$\Beta = c_{Normal} \times \mathbb{1}_{Normal} + c_{CUB} \ times \mathbb{1}_{CUB}$$
 
