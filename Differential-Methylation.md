@@ -7,5 +7,6 @@ Method from (Ding et a. 2023 from Briefings in Bioinformatics)[https://academic.
 > The median DNA methylation level across all strains was used as the reference level. Sex-specific probes (with modeled beta difference ≥ 0.01 between the two sexes) were excluded. Probes with an absolute value of slope coefficient ≥ 0.2 are considered SDMCs. Excluding all probes with variants, we calculated the effect sizes of strain and tissue-specific methylation differences (between the maximum and the minimum coefficient). For each strain, we define tissue independent SDMCs as CpGs whose methylation slope coefficients ≥0.2 in at least three of the four tissue types. Tissue-dependent hypermethylated SDMCs are defined as CpG probes that are hypermethylated in only one of the four tissue types.
 
 Equation for this multiple regression model:
+
 $$ \Beta = c_{Normal} \times \mathbb{1}_{Normal} + c_{CUB} \ times \mathbb{1}_{CUB} $$
 
