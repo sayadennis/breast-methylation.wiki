@@ -9,7 +9,7 @@ Method from (Ding et a. 2023 from Briefings in Bioinformatics)[https://academic.
 Equation for this multiple regression model:
 
 ```math
-B = \mathrm{Ref} + C_{Normal} \times \mathbb{1}_{Normal} + C_{CUB} \times \mathbb{1}_{CUB} + C_{OQ} \times \mathbb{1}_{OQ} + C_{AN} \times \mathbb{1}_{AN} + C_{TU} \times \mathbb{1}_{TU}
+B = \mathrm{Ref} + C_{\mathrm{Normal}} \times \mathbb{1}_{\mathrm{Normal}} + C_{CUB} \times \mathbb{1}_{CUB} + C_{OQ} \times \mathbb{1}_{OQ} + C_{AN} \times \mathbb{1}_{AN} + C_{TU} \times \mathbb{1}_{TU}
 ```
 
 where $B$ is the methylation beta value, $C$ denotes the coefficient, $\mathbb{1}$ denotes the binary dummy variable indicating tissue category. $Ref$ is the reference value, or intercept, which is set to the grand median beta value of a given probe across all tissue categories.
