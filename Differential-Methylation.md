@@ -9,5 +9,5 @@ Method from (Ding et a. 2023 from Briefings in Bioinformatics)[https://academic.
 Equation for this multiple regression model:
 
 ```math
-\Beta = c_{Normal} \times \mathbb{1}_{Normal} + c_{CUB} \ times \mathbb{1}_{CUB}
+B = \mathtext{Ref} C_{Normal} \times \mathbb{1}_{Normal} + C_{CUB} \times \mathbb{1}_{CUB} + C_{OQ} \times \mathbb{1}_{OQ} + C_{AN} \times \mathbb{1}_{AN} + C_{TU} \times \mathbb{1}_{TU}
 ```
