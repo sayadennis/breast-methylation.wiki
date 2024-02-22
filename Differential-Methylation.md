@@ -15,7 +15,7 @@ For interpretability, we performed pairwise differential methylation analysis be
 * `OQ` vs. `AN`
 * `AN` vs. `TU`
 
-The `DML()` function from `SeSAMe` was used for differential methylation analysis, controlled for patient age. We defined "differentially methylated" as those that had an adjusted p-value < 0.01 and slope > 0.01 or < 0.01.
+The `DML()` function from `SeSAMe` was used for differential methylation analysis, controlled for patient age. We defined "differentially methylated" as those that had an adjusted `p < 0.01` and `slope > 0.01` or `slope < -0.01`.
 
 # Number of differentially methylated probes
 
