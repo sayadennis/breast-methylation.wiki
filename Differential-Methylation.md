@@ -23,6 +23,13 @@ In the Sankey diagram below, the thickness of the flow and nodes represent the n
 
 ![Alt text](./img/dml_sankey_jsfiddle.png)
 
+Some interpretations:
+
+* `Normal` and `CUB` appear to have distinct methylation profiles
+* `CUB` and `OQ` appear to have virtually no difference in their methylation profiles
+* `OQ` and `AN` appear to have similar methylation profiles with minor differences
+* `AN` and `TU` have quite distinct methylation profiles
+
 The table below summarizes the number of probes that belong to probe sets of interest. In the tissue category comparisons, the category that comes first is used as the reference category.
 
 |                    | Higher methylation | Lower methylation |
