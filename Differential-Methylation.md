@@ -1,6 +1,6 @@
 # Analysis overview
 
-As described in [Patient and Sample Summary](Patient-and-Sample-Summary.md), we have five tissue categories: 
+As described in [Patient and Sample Summary](Patient-and-Sample-Summary), we have five tissue categories: 
 
 * `Normals` (cancer-free normals)
 * `CUB` (Normal tissue from contralateral breast in relation to tumor)
