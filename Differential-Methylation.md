@@ -1,15 +1,36 @@
-This page is a work in progress.
+# Differential analysis overview
 
-### Exploring methods 
+As described in [Patient and Sample Summary](Patient-and-Sample-Summary.md), we have five tissue categories: 
 
-Method from (Ding et a. 2023 from Briefings in Bioinformatics)[https://academic.oup.com/bib/article/24/1/bbac617/6974838?login=true#403754692]. In "Methods" > "Strain-specific differential methylation analysis" section:
+* `Normals` (cancer-free normals)
+* `CUB` (Normal tissue from contralateral breast in relation to tumor)
+* `OQ` (Normal tissue from opposite quadrant of the breast in relation to tumor)
+* `AN` (Adjacent normal tissue)
+* `TU` (Tumor tissue)
 
-> The median DNA methylation level across all strains was used as the reference level. Sex-specific probes (with modeled beta difference ≥ 0.01 between the two sexes) were excluded. Probes with an absolute value of slope coefficient ≥ 0.2 are considered SDMCs. Excluding all probes with variants, we calculated the effect sizes of strain and tissue-specific methylation differences (between the maximum and the minimum coefficient). For each strain, we define tissue independent SDMCs as CpGs whose methylation slope coefficients ≥0.2 in at least three of the four tissue types. Tissue-dependent hypermethylated SDMCs are defined as CpG probes that are hypermethylated in only one of the four tissue types.
+For interpretability, we performed pairwise differential methylation analysis between neighboring tissue categories with regards to proximity to tumor. In other words, we compared methylation in: 
 
-Equation for this multiple regression model:
+* `Normal` vs. `CUB`
+* `CUB` vs. `OQ`
+* `OQ` vs. `AN`
+* `AN` vs. `TU`
 
-```math
-B = \mathrm{Ref} + C_{\mathrm{Normal}} \times \mathbb{1}_{\mathrm{Normal}} + C_{\mathrm{CUB}} \times \mathbb{1}_{\mathrm{CUB}} + C_{\mathrm{OQ}} \times \mathbb{1}_{\mathrm{OQ}} + C_{\mathrm{AN}} \times \mathbb{1}_{\mathrm{AN}} + C_{\mathrm{TU}} \times \mathbb{1}_{\mathrm{TU}}
-```
+The `DML()` function from `SeSAMe` was used for differential methylation analysis, controlled for patient age. We defined "differentially methylated" as those that had an adjusted p-value < 0.01 and slope > 0.01 or < 0.01.
 
-where $B$ is the methylation beta value, $C$ denotes the coefficient, $\mathbb{1}$ denotes the binary dummy variable indicating tissue category. $Ref$ is the reference value, or intercept, which is set to the grand median beta value of a given probe across all tissue categories.
+# Number of differentially methylated probes
+
+In the Sankey diagram below, the thickness of the flow and nodes represent the number of probes that belong to each category.
+
+![Alt text](./img/dml_sankey_jsfiddle.png)
+
+The table below summarizes the number of probes that belong to probe sets of interest. In the tissue category comparisons, the category that comes first is used as the reference category.
+
+|                    | Higher methylation | Lower methylation |
+|:-------------------|:-------------------|:------------------|
+| `Normal` vs. `CUB` | 831                | 47545             |
+| `CUB` vs. `OQ`     | 0                  | 0                 |
+| `OQ` vs. `AN`      | 194                | 93                |
+| `AN` vs. `TU`      | 39872              | 61486             |
+
+It is noteworthy that there were 79 probes that had lower methylation in `AN` than `OQ` but had higher methylation in `TU` than `AN`, and 126 probes that had higher methylation in `AN` than `OQ` but lower methylation in `TU` compared to `AN`.
+

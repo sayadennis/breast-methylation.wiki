@@ -1,4 +1,4 @@
-# Clustering with beta values
+# Clustering with methylation signal (beta values)
 
 Shown below are scatter plots from PCA, tSNE, UMAP. The input matrix to these dimensionality reduction algorithms are shape 463 x 639,712. The rows represent samples (463 = 192 Normal + 70 CUB + 70 OQ + 61 AN + 70 TU) and the columns represent the methylation probes.
 
@@ -9,7 +9,7 @@ Interpretations of these plots:
 * TU are somewhat separated from CUB/OQ/AN 
 * Much of AN is overlapping with CUB/OQ, but some AN are overlapping with TU 
 
-Some papers have found that, based on a small subset of CpGs, ANs were distinguished from cancer-free normals ([Gao et al. 2018](https://www.sciencedirect.com/science/article/pii/S2352396418301531), based on 269 CpGs), but others have found a clear distinction between tumor and ANs, with ANs appearing more similar to cancer-free normals ([Castle et al. 2020](https://clinicalepigeneticsjournal.biomedcentral.com/articles/10.1186/s13148-020-00834-4), based on 286 CpGs). In our dataset, it appears that the cancer-free normals are distinct from all case-samples. However, there is a possibility that this is partially due to batch effect.
+Some papers have found that, based on a small subset of CpGs, ANs were distinguished from cancer-free normals ([Gao et al. 2018](https://www.sciencedirect.com/science/article/pii/S2352396418301531), based on 269 CpGs), but others have found a clear distinction between tumor and ANs, with ANs appearing more similar to cancer-free normals ([Castle et al. 2020](https://clinicalepigeneticsjournal.biomedcentral.com/articles/10.1186/s13148-020-00834-4), based on 286 CpGs). In our dataset, it appears that the cancer-free normals are distinct from all case-samples.
 
 ![Alt text](./img/clustering_by_sample_betas.png)
 
