@@ -1,4 +1,4 @@
-# Differential analysis overview
+# Analysis overview
 
 As described in [Patient and Sample Summary](Patient-and-Sample-Summary.md), we have five tissue categories: 
 
