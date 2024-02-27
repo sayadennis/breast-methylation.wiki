@@ -6,5 +6,7 @@ Below is the copy number segment visualizations for our case samples. Note:
 * Tumor samples frequently have highly aberrant copy number profiles, but not always
 * A very small subset of adjacent normal samples have high levels of aberrations
 
+            CUB                              OQ                              AN                              TU
+
 ![Alt text](./img/cnv_segments_combined_72.png)
 
