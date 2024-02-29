@@ -23,6 +23,10 @@ Data from different types of tissues are available for breast cancer patients (c
 
 # Tumor characteristics of cases
 
+## Histological type
+
+The majority of our cases has IDC (invasive ductal carcinoma). One patient (`CUB-194`) had Invasive carcinoma with both lobular and ductal features. 
+
 | Histology     | count      |
 |:--------------|-----------:|
 | DCIS          | 4 (5.6%)   |
@@ -30,17 +34,29 @@ Data from different types of tissues are available for breast cancer patients (c
 | ILC           | 13 (18.1%) |
 | IDC/ILC       | 1 (1.4%)   |
 
-| Grade                        | count      |
-|:-----------------------------|-----------:|
-| No histological grade (DCIS) | 19 (26.4%) |
-| I                            | 4 (5.6%)   |
-| II                           | 17 (23.6%) |
-| III                          | 32 (44.4%) |
+## Histological grade
+
+DCIS and ILC patients do not have histological grade. Only a small proportion of our cases are Grade I and the largest group is Grade III.
+
+| Grade                 | count      |
+|:----------------------|:-----------|
+| No histological grade | 19 (26.4%) |
+| I                     | 4 (5.6%)   |
+| II                    | 17 (23.6%) |
+| III                   | 32 (44.4%) |
+
+## ER Status
+
+We have about equal number of patients with ER-positive and ER-negative tumors.
 
 | ER   | count      |
 |:-----|:-----------|
 | +    | 37 (51.4%) |
 | -    | 35 (48.6%) |
+
+## HER2 Status
+
+HER2 was coded in the standard 4-level integers: 0 = Negative; 1 = Negative; 2 = Equivocal; 3 = Positive. For patients with equivocal results, results from an additional FISH test was used to determine HER2 status. Furthermore, HER2 status was missing for 3 DCIS and 1 ILC patient. (Test was likely not performed.) The majority of our cases were HER2 negative.
 
 | HER2     | count      |
 |:---------|-----------:|
@@ -49,6 +65,8 @@ Data from different types of tissues are available for breast cancer patients (c
 | Missing  | 4 (5.6%)   |
 
 # Racial distribution
+
+The majority of our cases and 100% of our controls were white.
 
 |        | Asian    | Black or African American   | White        | Other    |   Total |
 |:-------|:---------|:----------------------------|:-------------|:---------|--------:|
