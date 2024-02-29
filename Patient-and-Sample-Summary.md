@@ -21,6 +21,33 @@ Data from different types of tissues are available for breast cancer patients (c
 | ----------- | ----------------- | ----------- | ------------ |
 | Normal | `Normal` | Normal breast tissue. | 192/192 (100%) |
 
+# Tumor characteristics of cases
+
+| Histology     | count      |
+|:--------------|-----------:|
+| DCIS          | 4 (5.6%)   |
+| IDC           | 54 (75.0%) |
+| ILC           | 13 (18.1%) |
+| IDC/ILC       | 1 (1.4%)   |
+
+| Grade                        | count      |
+|:-----------------------------|-----------:|
+| No histological grade (DCIS) | 19 (26.4%) |
+| I                            | 4 (5.6%)   |
+| II                           | 17 (23.6%) |
+| III                          | 32 (44.4%) |
+
+| ER   | count      |
+|:-----|:-----------|
+| +    | 37 (51.4%) |
+| -    | 35 (48.6%) |
+
+| HER2     | count      |
+|:---------|-----------:|
+| Positive | 14 (19.4%) |
+| Negative | 54 (75.0%) |
+| Missing  | 4 (5.6%)   |
+
 # Racial distribution
 
 |        | Asian    | Black or African American   | White        | Other    |   Total |
