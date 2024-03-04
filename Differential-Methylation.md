@@ -32,12 +32,12 @@ Some interpretations:
 
 The table below summarizes the number of probes that belong to probe sets of interest. In the tissue category comparisons, the category that comes first is used as the reference category.
 
-|                    | Higher methylation | Lower methylation |
-|:-------------------|:-------------------|:------------------|
-| `Normal` vs. `CUB` | 831                | 47545             |
-| `CUB` vs. `OQ`     | 0                  | 0                 |
-| `OQ` vs. `AN`      | 194                | 93                |
-| `AN` vs. `TU`      | 39872              | 61486             |
+|               |   Higher |   Lower |
+|:--------------|---------:|--------:|
+| Normal vs CUB |      958 |   49043 |
+| CUB vs OQ     |        0 |       0 |
+| OQ vs AN      |      185 |      89 |
+| AN vs TU      |    40298 |   61669 |
 
 It is noteworthy that there were 79 probes that had lower methylation in `AN` than `OQ` but had higher methylation in `TU` than `AN`, and 126 probes that had higher methylation in `AN` than `OQ` but lower methylation in `TU` compared to `AN`.
 
