@@ -15,7 +15,7 @@ For interpretability, we performed pairwise differential methylation analysis be
 * `OQ` vs. `AN`
 * `AN` vs. `TU`
 
-The `DML()` function from `SeSAMe` was used for differential methylation analysis, controlled for patient age. We defined "differentially methylated" as those that had an adjusted `p < 0.01` and `slope > 0.01` or `slope < -0.01`.
+The `DML()` function from `SeSAMe` was used for differential methylation analysis, controlled for patient age. We defined "differentially methylated" as those that had an adjusted `p < 0.01` and `slope > 0.1` or `slope < -0.1`.
 
 # Number of differentially methylated probes
 
@@ -34,10 +34,10 @@ The table below summarizes the number of probes that belong to probe sets of int
 
 |               |   Higher |   Lower |
 |:--------------|---------:|--------:|
-| Normal vs CUB |      958 |   49043 |
+| Normal vs CUB |     1042 |   49590 |
 | CUB vs OQ     |        0 |       0 |
 | OQ vs AN      |      185 |      89 |
 | AN vs TU      |    40298 |   61669 |
 
-It is noteworthy that there were 79 probes that had lower methylation in `AN` than `OQ` but had higher methylation in `TU` than `AN`, and 126 probes that had higher methylation in `AN` than `OQ` but lower methylation in `TU` compared to `AN`.
+It is noteworthy that there were 76 probes that had lower methylation in `AN` than `OQ` but had higher methylation in `TU` than `AN`, and 113 probes that had higher methylation in `AN` than `OQ` but lower methylation in `TU` compared to `AN`.
 
