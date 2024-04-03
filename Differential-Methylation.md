@@ -2,7 +2,7 @@
 
 As described in [Patient and Sample Summary](Patient-and-Sample-Summary), we have five tissue categories: 
 
-* `Normals` (cancer-free normals)
+* `CFN` (Cancer-free normals)
 * `CUB` (Normal tissue from contralateral breast in relation to tumor)
 * `OQ` (Normal tissue from opposite quadrant of the breast in relation to tumor)
 * `AN` (Adjacent normal tissue)
@@ -10,7 +10,7 @@ As described in [Patient and Sample Summary](Patient-and-Sample-Summary), we hav
 
 For interpretability, we performed pairwise differential methylation analysis between neighboring tissue categories with regards to proximity to tumor. In other words, we compared methylation in: 
 
-* `Normal` vs. `CUB`
+* `CFN` vs. `CUB`
 * `CUB` vs. `OQ`
 * `OQ` vs. `AN`
 * `AN` vs. `TU`
@@ -25,7 +25,7 @@ In the Sankey diagram below, the thickness of the flow and nodes represent the n
 
 Some interpretations:
 
-* `Normal` and `CUB` appear to have distinct methylation profiles
+* `CFN` and `CUB` appear to have distinct methylation profiles
 * `CUB` and `OQ` appear to have virtually no difference in their methylation profiles
 * `OQ` and `AN` appear to have similar methylation profiles with minor differences
 * `AN` and `TU` have quite distinct methylation profiles
@@ -34,7 +34,7 @@ The table below summarizes the number of probes that belong to probe sets of int
 
 |               |   Higher |   Lower |
 |:--------------|---------:|--------:|
-| Normal vs CUB |     1042 |   49590 |
+| CFN vs CUB |     1042 |   49590 |
 | CUB vs OQ     |        0 |       0 |
 | OQ vs AN      |      185 |      89 |
 | AN vs TU      |    40298 |   61669 |

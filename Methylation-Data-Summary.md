@@ -4,7 +4,7 @@ Shown below are scatter plots from PCA, tSNE, UMAP. The input matrix to these di
 
 Interpretations of these plots:
 
-* Normals seem to be separated from all others 
+* CFNs seem to be separated from all others 
 * CUB and OQ are mostly overlapping with each other 
 * TU are somewhat separated from CUB/OQ/AN 
 * Much of AN is overlapping with CUB/OQ, but some AN are overlapping with TU 
@@ -25,7 +25,7 @@ The `R` values in the plots are the Pearson correlation coefficients. The slope 
 
 # Estimated fractions of leukocytes
 
-Leukocyte fractions were inferred using the `estimateLeukocyte()` function of `SeSAMe`. Normals appear to have generally lower levels of leukocytes. Distributions appear comparable between CUB/OQ/AN, but the spread is slightly wider in ANs. Tumor samples have a much wider spread, as well as a noticeably higher median.
+Leukocyte fractions were inferred using the `estimateLeukocyte()` function of `SeSAMe`. CFNs appear to have generally lower levels of leukocytes. Distributions appear comparable between CUB/OQ/AN, but the spread is slightly wider in ANs. Tumor samples have a much wider spread, as well as a noticeably higher median.
 
 ![Alt text](./img/EstLeukFrac_violin.png)
 

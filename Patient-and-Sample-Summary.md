@@ -12,14 +12,14 @@ Data from different types of tissues are available for breast cancer patients (c
 | ----------- | ----------------- | ----------- | ------------ |
 | Tumor | `TU` | Breast cancer tumor tissue. | 72/72 (100%) |
 | Adjacent normal | `AN` | Normal tissue adjacent to the tumor. | 63/72 (87.5%) |
-| Opposite quadrant | `OQ` | Tissue from the opposite quadrant of the breast in relation to tumor. | 70/72 (97.2%) |
-| Contralateral breast | `CUB` | Tissue from contralateral breast in relation to tumor. | 71/72 (98.6%) |
+| Opposite quadrant | `OQ` | Normal tissue from the opposite quadrant of the breast in relation to tumor. | 70/72 (97.2%) |
+| Contralateral breast | `CUB` | Normal tissue from contralateral breast in relation to tumor. | 71/72 (98.6%) |
 
 ## Controls 
 
 | Tissue type | Often labeled as: | Description | Availability |
 | ----------- | ----------------- | ----------- | ------------ |
-| Normal | `Normal` | Normal breast tissue. | 182/182 (100%) |
+| Cancer-free normal | `CFN` | Normal breast tissue from cancer-free patients. | 182/182 (100%) |
 
 # Tumor characteristics of cases
 
